@@ -2,7 +2,14 @@
 
 《酒鬼女神的酒诡》单局托管 Mod。默认在本机读取酒桌状态，结合手牌、已知杯位和硬币预算选择下一步操作。也可以接入兼容 OpenAI Chat Completions 的文本或视觉模型。
 
-适配 Windows x64、Steam 4150720、Build 27263398，需要 .NET 9 桌面运行时。保持整个目录在游戏根目录的 Mods\PukeyPilot 下。助手启动时会搜索 Steam 库和安装清单，验证游戏程序及资源，并每两秒根据完整路径检查游戏进程，显示安装目录和 PID。移动游戏后请重启助手。
+## 下载安装
+
+适配 Windows 10 2004 及以上或 Windows 11 x64、Steam 4150720、游戏 Build 27263398。发布包已包含 .NET 桌面运行时与 UE4SS。
+
+1. 从 [GitHub Releases](https://github.com/LanGYou-desu/PukeyPilot/releases/latest) 下载名称以 `-win-x64.zip` 结尾的文件。GitHub 自动生成的 Source code 压缩包仅含源码。
+2. 退出游戏和助手，解压 ZIP。在 Steam 库中右键游戏，选择「管理」→「浏览本地文件」。
+3. 把解压出的 `Mods` 文件夹复制到游戏根目录。升级前请确认旧版已收回加载器，再移走旧的 `Mods\PukeyPilot`。保留其他 Mod。
+4. 打开 `Mods\PukeyPilot\PukeyPilot.exe`。请保留整个目录结构。助手会自动搜索 Steam 库，核对安装目录，并每两秒检查游戏进程和 PID。移动游戏后请重启助手。
 
 ## 从源码构建和安装
 
@@ -20,7 +27,7 @@ pwsh -File .\build.ps1
 pwsh -File .\build.ps1 -UE4SSZip .\UE4SS_v4.0.0-45-gba9c1253.zip
 ```
 
-测试成功后，退出游戏和助手。将 `out` 目录内的文件和子目录一起复制到游戏根目录下的 `Mods\PukeyPilot`，确保 `PukeyPilot.exe` 与 `Runtime` 同级。构建和自检不启动游戏，也不需要真实模型密钥。
+默认构建输出到 `out`，运行该版本需安装 .NET 9 桌面运行时。要生成包含运行时的发布包，请运行 `pwsh -File .\build.ps1 -Package`。脚本会解压并自检，成功后在 `artifacts` 目录内生成带版本号的 ZIP 和 SHA-256 校验文件。构建和自检不启动游戏，也不需要真实模型密钥。
 
 ## 直接用本地策略
 
@@ -55,7 +62,7 @@ pwsh -File .\build.ps1 -UE4SSZip .\UE4SS_v4.0.0-45-gba9c1253.zip
 
 ## 验证范围
 
-在独立游戏副本和隔离存档中完成了 99 场模式第 1 轮的三场单局测试，两胜一平。使用测试程序驱动真实游戏状态和按键，未联测正常桌面热键的完整流程。实战打出过查验，其他卡牌使用构造局面测试。未验证连续 99 场、实际超醉、全部高阶效果或真实在线模型。游戏升级、特殊规则或未识别的控件可能导致提前停止或误判。运行目录中的 self-test.txt 和 capture-test.txt 记录本机自检结果。
+在独立游戏副本和隔离存档中完成了 99 场模式第 1 轮的三场单局测试，两胜一平。使用测试程序驱动真实游戏状态和按键，未联测正常桌面热键的完整流程。实战打出过查验，其他卡牌使用构造局面测试。未验证连续 99 场、实际超醉、全部高阶效果或真实在线模型。游戏升级、特殊规则或未识别的控件可能导致提前停止或误判。可在程序所在目录运行 `.\PukeyPilot.exe --self-test` 和 `.\PukeyPilot.exe --capture-test` 生成本机自检记录。
 
 ## 许可与第三方依赖
 
