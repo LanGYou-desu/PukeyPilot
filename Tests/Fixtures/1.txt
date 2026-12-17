@@ -1,0 +1,13 @@
+card
+FEMME.alcohol=2
+FEMME.limit=9
+TextBlock_Level=查验
+YOU.alcohol=4
+YOU.limit=15
+card.1=查验
+detail.Text_TrickCost=0
+focus=1
+glass.Left=G1
+required.1=1
+turn=1
+usable.1=true

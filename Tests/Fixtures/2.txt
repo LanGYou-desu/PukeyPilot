@@ -1,0 +1,10 @@
+target
+FEMME.alcohol=2
+FEMME.limit=9
+TextBlock_Level=指定左杯
+YOU.alcohol=4
+YOU.limit=15
+focus=Left
+glass.Left=G1
+selected=G1
+turn=1

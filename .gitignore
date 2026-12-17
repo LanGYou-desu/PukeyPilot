@@ -1,0 +1,40 @@
+# .NET and local tooling
+bin/
+obj/
+out/
+artifacts/
+.vs/
+.idea/
+*.user
+*.suo
+*.pdb
+
+# Local dependencies and release packages
+deps/
+.deps/
+Runtime/
+*.dll
+*.exe
+*.zip
+
+# Credentials, game state, screenshots and test logs
+.env
+.env.*
+settings.json
+*.pem
+*.key
+*.sav
+Backups/
+MatchLab/
+*.dmp
+*.log
+*.vdf
+*.pak
+*.ucas
+*.utoc
+*.jpg
+*.png
+observe.req
+observe.state
+self-test.txt
+capture-test.txt

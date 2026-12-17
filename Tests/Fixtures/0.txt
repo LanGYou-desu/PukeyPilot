@@ -1,0 +1,11 @@
+deal
+FEMME.alcohol=2
+FEMME.limit=9
+TextBlock_Level=确认酒组
+YOU.alcohol=4
+YOU.limit=15
+cost.left=0
+cost.right=0
+deck=1,1,5
+focus=right
+turn=1

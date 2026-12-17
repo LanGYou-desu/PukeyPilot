@@ -1,0 +1,10 @@
+rule
+FEMME.alcohol=2
+FEMME.limit=9
+TextBlock_Level=接受规则
+YOU.alcohol=4
+YOU.limit=15
+cost.left=0
+cost.right=0
+focus=right
+turn=1
